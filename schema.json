@@ -1,0 +1,5363 @@
+{
+  "types": [
+    {
+      "name": "Address",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "address",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "city",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "state",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "String",
+      "kind": "SCALAR",
+      "description": "The `String` scalar type represents textual data, represented as UTF-8 character sequences. The String type is most often used by GraphQL to represent free-form human-readable text.",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Capsule",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "missions",
+          "description": null,
+          "type": "CapsuleMission",
+          "typeDisplay": "[CapsuleMission]",
+          "nullable": true
+        },
+        {
+          "name": "original_launch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "reuse_count",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "ID",
+      "kind": "SCALAR",
+      "description": "The `ID` scalar type represents a unique identifier, often used to refetch an object or as key for a cache. The ID type appears in a JSON response as a String; however, it is not intended to be human-readable. When expected as an input type, any string (such as `\"4\"`) or integer (such as `4`) input value will be accepted as an ID.",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Int",
+      "kind": "SCALAR",
+      "description": "The `Int` scalar type represents non-fractional signed whole numeric values. Int can represent values between -(2^31) and 2^31 - 1.",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "CapsuleMission",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "flight",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "CapsulesFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mission",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "original_launch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "reuse_count",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "Core",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "asds_attempts",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "asds_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "block",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "missions",
+          "description": null,
+          "type": "CapsuleMission",
+          "typeDisplay": "[CapsuleMission]",
+          "nullable": true
+        },
+        {
+          "name": "original_launch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "reuse_count",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "rtls_attempts",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "rtls_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "water_landing",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Boolean",
+      "kind": "SCALAR",
+      "description": "The `Boolean` scalar type represents `true` or `false`.",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "CoreMission",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "flight",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "CoresFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "asds_attempts",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "asds_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "block",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "missions",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "original_launch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "reuse_count",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rtls_attempts",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rtls_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "water_landing",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "Date",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Distance",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "feet",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "meters",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Float",
+      "kind": "SCALAR",
+      "description": "The `Float` scalar type represents signed double-precision fractional values as specified by [IEEE 754](https://en.wikipedia.org/wiki/IEEE_floating_point).",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Dragon",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "active",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "crew_capacity",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "diameter",
+          "description": null,
+          "type": "Distance",
+          "typeDisplay": "Distance",
+          "nullable": true
+        },
+        {
+          "name": "dry_mass_kg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "dry_mass_lb",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "first_flight",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "heat_shield",
+          "description": null,
+          "type": "DragonHeatShield",
+          "typeDisplay": "DragonHeatShield",
+          "nullable": true
+        },
+        {
+          "name": "height_w_trunk",
+          "description": null,
+          "type": "Distance",
+          "typeDisplay": "Distance",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "launch_payload_mass",
+          "description": null,
+          "type": "Mass",
+          "typeDisplay": "Mass",
+          "nullable": true
+        },
+        {
+          "name": "launch_payload_vol",
+          "description": null,
+          "type": "Volume",
+          "typeDisplay": "Volume",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "orbit_duration_yr",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "pressurized_capsule",
+          "description": null,
+          "type": "DragonPressurizedCapsule",
+          "typeDisplay": "DragonPressurizedCapsule",
+          "nullable": true
+        },
+        {
+          "name": "return_payload_mass",
+          "description": null,
+          "type": "Mass",
+          "typeDisplay": "Mass",
+          "nullable": true
+        },
+        {
+          "name": "return_payload_vol",
+          "description": null,
+          "type": "Volume",
+          "typeDisplay": "Volume",
+          "nullable": true
+        },
+        {
+          "name": "sidewall_angle_deg",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "thrusters",
+          "description": null,
+          "type": "DragonThrust",
+          "typeDisplay": "[DragonThrust]",
+          "nullable": true
+        },
+        {
+          "name": "trunk",
+          "description": null,
+          "type": "DragonTrunk",
+          "typeDisplay": "DragonTrunk",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "DragonHeatShield",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "dev_partner",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "material",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "size_meters",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "temp_degrees",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "DragonPressurizedCapsule",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "payload_volume",
+          "description": null,
+          "type": "Volume",
+          "typeDisplay": "Volume",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "DragonThrust",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "amount",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "fuel_1",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "fuel_2",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "pods",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "thrust",
+          "description": null,
+          "type": "Force",
+          "typeDisplay": "Force",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "DragonTrunk",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "cargo",
+          "description": null,
+          "type": "DragonTrunkCargo",
+          "typeDisplay": "DragonTrunkCargo",
+          "nullable": true
+        },
+        {
+          "name": "trunk_volume",
+          "description": null,
+          "type": "Volume",
+          "typeDisplay": "Volume",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "DragonTrunkCargo",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "solar_array",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "unpressurized_cargo",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Force",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "kN",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "lbf",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "HistoriesResult",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "History",
+          "typeDisplay": "[History]",
+          "nullable": true
+        },
+        {
+          "name": "result",
+          "description": null,
+          "type": "Result",
+          "typeDisplay": "Result",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "History",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "details",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "event_date_unix",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "event_date_utc",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "flight",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "Launch",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "links",
+          "description": null,
+          "type": "Link",
+          "typeDisplay": "Link",
+          "nullable": true
+        },
+        {
+          "name": "title",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "HistoryFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "end",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "flight_number",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "start",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "Info",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "ceo",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "coo",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "cto",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "cto_propulsion",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "employees",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "founded",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "founder",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "headquarters",
+          "description": null,
+          "type": "Address",
+          "typeDisplay": "Address",
+          "nullable": true
+        },
+        {
+          "name": "launch_sites",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "links",
+          "description": null,
+          "type": "InfoLinks",
+          "typeDisplay": "InfoLinks",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "summary",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "test_sites",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "valuation",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "vehicles",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "InfoLinks",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "elon_twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "flickr",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "website",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Landpad",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "attempted_landings",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "details",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "full_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "landing_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "location",
+          "description": null,
+          "type": "Location",
+          "typeDisplay": "Location",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "successful_landings",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Launch",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "details",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "is_tentative",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "launch_date_local",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "launch_date_unix",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "launch_date_utc",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "launch_site",
+          "description": null,
+          "type": "LaunchSite",
+          "typeDisplay": "LaunchSite",
+          "nullable": true
+        },
+        {
+          "name": "launch_success",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "launch_year",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "links",
+          "description": null,
+          "type": "LaunchLinks",
+          "typeDisplay": "LaunchLinks",
+          "nullable": true
+        },
+        {
+          "name": "mission_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String]",
+          "nullable": true
+        },
+        {
+          "name": "mission_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "LaunchRocket",
+          "typeDisplay": "LaunchRocket",
+          "nullable": true
+        },
+        {
+          "name": "ships",
+          "description": null,
+          "type": "Ship",
+          "typeDisplay": "[Ship]",
+          "nullable": true
+        },
+        {
+          "name": "static_fire_date_unix",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "static_fire_date_utc",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "telemetry",
+          "description": null,
+          "type": "LaunchTelemetry",
+          "typeDisplay": "LaunchTelemetry",
+          "nullable": true
+        },
+        {
+          "name": "tentative_max_precision",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "upcoming",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "apoapsis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "block",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "cap_serial",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "capsule_reuse",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "core_flight",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "core_reuse",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "core_serial",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "customer",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "eccentricity",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "end",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "epoch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "fairings_recovered",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "fairings_recovery_attempt",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "fairings_reuse",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "fairings_reused",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "fairings_ship",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "gridfins",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "inclination_deg",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "land_success",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "landing_intent",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "landing_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "landing_vehicle",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "launch_date_local",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "launch_date_utc",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "launch_success",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "launch_year",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "legs",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "lifespan_years",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "manufacturer",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mean_motion",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mission_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mission_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "nationality",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "norad_id",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "orbit",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "payload_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "payload_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "periapsis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "period_min",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "raan",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "reference_system",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "regime",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "reused",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "second_stage_block",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "semi_major_axis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "ship",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "side_core1_reuse",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "side_core2_reuse",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "site_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "site_name_long",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "site_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "start",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "tbd",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "tentative_max_precision",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "tentative",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchLinks",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "article_link",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "flickr_images",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String]",
+          "nullable": true
+        },
+        {
+          "name": "mission_patch",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "mission_patch_small",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "presskit",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "reddit_campaign",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "reddit_launch",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "reddit_media",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "reddit_recovery",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "video_link",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchRocket",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "fairings",
+          "description": null,
+          "type": "LaunchRocketFairings",
+          "typeDisplay": "LaunchRocketFairings",
+          "nullable": true
+        },
+        {
+          "name": "first_stage",
+          "description": null,
+          "type": "LaunchRocketFirstStage",
+          "typeDisplay": "LaunchRocketFirstStage",
+          "nullable": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "Rocket",
+          "typeDisplay": "Rocket",
+          "nullable": true
+        },
+        {
+          "name": "rocket_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "rocket_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "second_stage",
+          "description": null,
+          "type": "LaunchRocketSecondStage",
+          "typeDisplay": "LaunchRocketSecondStage",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchRocketFairings",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "recovered",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "recovery_attempt",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "reused",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "ship",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchRocketFirstStage",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "cores",
+          "description": null,
+          "type": "LaunchRocketFirstStageCore",
+          "typeDisplay": "[LaunchRocketFirstStageCore]",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchRocketFirstStageCore",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "block",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "core",
+          "description": null,
+          "type": "Core",
+          "typeDisplay": "Core",
+          "nullable": true
+        },
+        {
+          "name": "flight",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "gridfins",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "land_success",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "landing_intent",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "landing_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "landing_vehicle",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "legs",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "reused",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchRocketSecondStage",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "block",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "payloads",
+          "description": null,
+          "type": "Payload",
+          "typeDisplay": "[Payload]",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchSite",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "site_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "site_name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "site_name_long",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchTelemetry",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "flight_club",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "LaunchesPastResult",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "[Launch]",
+          "nullable": true
+        },
+        {
+          "name": "result",
+          "description": null,
+          "type": "Result",
+          "typeDisplay": "Result",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Launchpad",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "attempted_launches",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "details",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "location",
+          "description": null,
+          "type": "Location",
+          "typeDisplay": "Location",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "successful_launches",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "vehicles_launched",
+          "description": null,
+          "type": "Rocket",
+          "typeDisplay": "[Rocket]",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Link",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "article",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "reddit",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Location",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "latitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "region",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Mass",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "kg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "lb",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Mission",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "description",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "manufacturers",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String]",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "payloads",
+          "description": null,
+          "type": "Payload",
+          "typeDisplay": "[Payload]",
+          "nullable": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "website",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "MissionResult",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "Mission",
+          "typeDisplay": "[Mission]",
+          "nullable": true
+        },
+        {
+          "name": "result",
+          "description": null,
+          "type": "Result",
+          "typeDisplay": "Result",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "MissionsFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "manufacturer",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "payload_id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "Mutation",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "delete_users",
+          "description": "delete data from the table: \"users\"",
+          "type": "users_mutation_response",
+          "typeDisplay": "users_mutation_response",
+          "nullable": true
+        },
+        {
+          "name": "insert_users",
+          "description": "insert data into the table: \"users\"",
+          "type": "users_mutation_response",
+          "typeDisplay": "users_mutation_response",
+          "nullable": true
+        },
+        {
+          "name": "update_users",
+          "description": "update data of the table: \"users\"",
+          "type": "users_mutation_response",
+          "typeDisplay": "users_mutation_response",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "ObjectID",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Payload",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "customers",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String]",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "manufacturer",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "nationality",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "norad_id",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "[Int]",
+          "nullable": true
+        },
+        {
+          "name": "orbit",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "orbit_params",
+          "description": null,
+          "type": "PayloadOrbitParams",
+          "typeDisplay": "PayloadOrbitParams",
+          "nullable": true
+        },
+        {
+          "name": "payload_mass_kg",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "payload_mass_lbs",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "payload_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "reused",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "PayloadOrbitParams",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "apoapsis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "arg_of_pericenter",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "eccentricity",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "epoch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "inclination_deg",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "lifespan_years",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "mean_anomaly",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "mean_motion",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "periapsis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "period_min",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "raan",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "reference_system",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "regime",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "semi_major_axis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "PayloadsFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "apoapsis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "customer",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "eccentricity",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "epoch",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "inclination_deg",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "lifespan_years",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "manufacturer",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mean_motion",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "nationality",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "norad_id",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "orbit",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "payload_id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "payload_type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "periapsis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "period_min",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "raan",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "reference_system",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "regime",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "reused",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "semi_major_axis_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "Query",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "capsule",
+          "description": null,
+          "type": "Capsule",
+          "typeDisplay": "Capsule",
+          "nullable": true
+        },
+        {
+          "name": "capsules",
+          "description": null,
+          "type": "Capsule",
+          "typeDisplay": "[Capsule]",
+          "nullable": true
+        },
+        {
+          "name": "capsulesPast",
+          "description": null,
+          "type": "Capsule",
+          "typeDisplay": "[Capsule]",
+          "nullable": true
+        },
+        {
+          "name": "capsulesUpcoming",
+          "description": null,
+          "type": "Capsule",
+          "typeDisplay": "[Capsule]",
+          "nullable": true
+        },
+        {
+          "name": "company",
+          "description": null,
+          "type": "Info",
+          "typeDisplay": "Info",
+          "nullable": true
+        },
+        {
+          "name": "core",
+          "description": null,
+          "type": "Core",
+          "typeDisplay": "Core",
+          "nullable": true
+        },
+        {
+          "name": "cores",
+          "description": null,
+          "type": "Core",
+          "typeDisplay": "[Core]",
+          "nullable": true
+        },
+        {
+          "name": "coresPast",
+          "description": null,
+          "type": "Core",
+          "typeDisplay": "[Core]",
+          "nullable": true
+        },
+        {
+          "name": "coresUpcoming",
+          "description": null,
+          "type": "Core",
+          "typeDisplay": "[Core]",
+          "nullable": true
+        },
+        {
+          "name": "dragon",
+          "description": null,
+          "type": "Dragon",
+          "typeDisplay": "Dragon",
+          "nullable": true
+        },
+        {
+          "name": "dragons",
+          "description": null,
+          "type": "Dragon",
+          "typeDisplay": "[Dragon]",
+          "nullable": true
+        },
+        {
+          "name": "histories",
+          "description": null,
+          "type": "History",
+          "typeDisplay": "[History]",
+          "nullable": true
+        },
+        {
+          "name": "historiesResult",
+          "description": null,
+          "type": "HistoriesResult",
+          "typeDisplay": "HistoriesResult",
+          "nullable": true
+        },
+        {
+          "name": "history",
+          "description": null,
+          "type": "History",
+          "typeDisplay": "History",
+          "nullable": true
+        },
+        {
+          "name": "landpad",
+          "description": null,
+          "type": "Landpad",
+          "typeDisplay": "Landpad",
+          "nullable": true
+        },
+        {
+          "name": "landpads",
+          "description": null,
+          "type": "Landpad",
+          "typeDisplay": "[Landpad]",
+          "nullable": true
+        },
+        {
+          "name": "launch",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "Launch",
+          "nullable": true
+        },
+        {
+          "name": "launchLatest",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "Launch",
+          "nullable": true
+        },
+        {
+          "name": "launchNext",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "Launch",
+          "nullable": true
+        },
+        {
+          "name": "launches",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "[Launch]",
+          "nullable": true
+        },
+        {
+          "name": "launchesPast",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "[Launch]",
+          "nullable": true
+        },
+        {
+          "name": "launchesPastResult",
+          "description": null,
+          "type": "LaunchesPastResult",
+          "typeDisplay": "LaunchesPastResult",
+          "nullable": true
+        },
+        {
+          "name": "launchesUpcoming",
+          "description": null,
+          "type": "Launch",
+          "typeDisplay": "[Launch]",
+          "nullable": true
+        },
+        {
+          "name": "launchpad",
+          "description": null,
+          "type": "Launchpad",
+          "typeDisplay": "Launchpad",
+          "nullable": true
+        },
+        {
+          "name": "launchpads",
+          "description": null,
+          "type": "Launchpad",
+          "typeDisplay": "[Launchpad]",
+          "nullable": true
+        },
+        {
+          "name": "payload",
+          "description": null,
+          "type": "Payload",
+          "typeDisplay": "Payload",
+          "nullable": true
+        },
+        {
+          "name": "payloads",
+          "description": null,
+          "type": "Payload",
+          "typeDisplay": "[Payload]",
+          "nullable": true
+        },
+        {
+          "name": "roadster",
+          "description": null,
+          "type": "Roadster",
+          "typeDisplay": "Roadster",
+          "nullable": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "Rocket",
+          "typeDisplay": "Rocket",
+          "nullable": true
+        },
+        {
+          "name": "rockets",
+          "description": null,
+          "type": "Rocket",
+          "typeDisplay": "[Rocket]",
+          "nullable": true
+        },
+        {
+          "name": "rocketsResult",
+          "description": null,
+          "type": "RocketsResult",
+          "typeDisplay": "RocketsResult",
+          "nullable": true
+        },
+        {
+          "name": "ship",
+          "description": null,
+          "type": "Ship",
+          "typeDisplay": "Ship",
+          "nullable": true
+        },
+        {
+          "name": "ships",
+          "description": null,
+          "type": "Ship",
+          "typeDisplay": "[Ship]",
+          "nullable": true
+        },
+        {
+          "name": "shipsResult",
+          "description": null,
+          "type": "ShipsResult",
+          "typeDisplay": "ShipsResult",
+          "nullable": true
+        },
+        {
+          "name": "users",
+          "description": "fetch data from the table: \"users\"",
+          "type": "users",
+          "typeDisplay": "[users!]!",
+          "nullable": false
+        },
+        {
+          "name": "users_aggregate",
+          "description": "fetch aggregated fields from the table: \"users\"",
+          "type": "users_aggregate",
+          "typeDisplay": "users_aggregate!",
+          "nullable": false
+        },
+        {
+          "name": "users_by_pk",
+          "description": "fetch data from the table: \"users\" using primary key columns",
+          "type": "users",
+          "typeDisplay": "users",
+          "nullable": true
+        },
+        {
+          "name": "_service",
+          "description": null,
+          "type": "_Service",
+          "typeDisplay": "_Service!",
+          "nullable": false
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Result",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "totalCount",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Roadster",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "apoapsis_au",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "details",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "earth_distance_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "earth_distance_mi",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "eccentricity",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "epoch_jd",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "inclination",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "launch_date_unix",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "launch_date_utc",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "launch_mass_kg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "launch_mass_lbs",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "mars_distance_km",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "mars_distance_mi",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "norad_id",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "orbit_type",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "periapsis_arg",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "periapsis_au",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "period_days",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "semi_major_axis_au",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "speed_kph",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "speed_mph",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Rocket",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "active",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "boosters",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "company",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "cost_per_launch",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "country",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "description",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "diameter",
+          "description": null,
+          "type": "Distance",
+          "typeDisplay": "Distance",
+          "nullable": true
+        },
+        {
+          "name": "engines",
+          "description": null,
+          "type": "RocketEngines",
+          "typeDisplay": "RocketEngines",
+          "nullable": true
+        },
+        {
+          "name": "first_flight",
+          "description": null,
+          "type": "Date",
+          "typeDisplay": "Date",
+          "nullable": true
+        },
+        {
+          "name": "first_stage",
+          "description": null,
+          "type": "RocketFirstStage",
+          "typeDisplay": "RocketFirstStage",
+          "nullable": true
+        },
+        {
+          "name": "height",
+          "description": null,
+          "type": "Distance",
+          "typeDisplay": "Distance",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "landing_legs",
+          "description": null,
+          "type": "RocketLandingLegs",
+          "typeDisplay": "RocketLandingLegs",
+          "nullable": true
+        },
+        {
+          "name": "mass",
+          "description": null,
+          "type": "Mass",
+          "typeDisplay": "Mass",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "payload_weights",
+          "description": null,
+          "type": "RocketPayloadWeight",
+          "typeDisplay": "[RocketPayloadWeight]",
+          "nullable": true
+        },
+        {
+          "name": "second_stage",
+          "description": null,
+          "type": "RocketSecondStage",
+          "typeDisplay": "RocketSecondStage",
+          "nullable": true
+        },
+        {
+          "name": "stages",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "success_rate_pct",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "wikipedia",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketEngines",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "engine_loss_max",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "layout",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "number",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "propellant_1",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "propellant_2",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "thrust_sea_level",
+          "description": null,
+          "type": "Force",
+          "typeDisplay": "Force",
+          "nullable": true
+        },
+        {
+          "name": "thrust_to_weight",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "thrust_vacuum",
+          "description": null,
+          "type": "Force",
+          "typeDisplay": "Force",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "version",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketFirstStage",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "burn_time_sec",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "engines",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "fuel_amount_tons",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "reusable",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "thrust_sea_level",
+          "description": null,
+          "type": "Force",
+          "typeDisplay": "Force",
+          "nullable": true
+        },
+        {
+          "name": "thrust_vacuum",
+          "description": null,
+          "type": "Force",
+          "typeDisplay": "Force",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketLandingLegs",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "material",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "number",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketPayloadWeight",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "kg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "lb",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketSecondStage",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "burn_time_sec",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "engines",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "fuel_amount_tons",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "payloads",
+          "description": null,
+          "type": "RocketSecondStagePayloads",
+          "typeDisplay": "RocketSecondStagePayloads",
+          "nullable": true
+        },
+        {
+          "name": "thrust",
+          "description": null,
+          "type": "Force",
+          "typeDisplay": "Force",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketSecondStagePayloadCompositeFairing",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "diameter",
+          "description": null,
+          "type": "Distance",
+          "typeDisplay": "Distance",
+          "nullable": true
+        },
+        {
+          "name": "height",
+          "description": null,
+          "type": "Distance",
+          "typeDisplay": "Distance",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketSecondStagePayloads",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "composite_fairing",
+          "description": null,
+          "type": "RocketSecondStagePayloadCompositeFairing",
+          "typeDisplay": "RocketSecondStagePayloadCompositeFairing",
+          "nullable": true
+        },
+        {
+          "name": "option_1",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "RocketsResult",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "Rocket",
+          "typeDisplay": "[Rocket]",
+          "nullable": true
+        },
+        {
+          "name": "result",
+          "description": null,
+          "type": "Result",
+          "typeDisplay": "Result",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Ship",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "abs",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "active",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true
+        },
+        {
+          "name": "attempted_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "class",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "course_deg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "home_port",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true
+        },
+        {
+          "name": "image",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "imo",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "missions",
+          "description": null,
+          "type": "ShipMission",
+          "typeDisplay": "[ShipMission]",
+          "nullable": true
+        },
+        {
+          "name": "mmsi",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "model",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "position",
+          "description": null,
+          "type": "ShipLocation",
+          "typeDisplay": "ShipLocation",
+          "nullable": true
+        },
+        {
+          "name": "roles",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String]",
+          "nullable": true
+        },
+        {
+          "name": "speed_kn",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "successful_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "url",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "weight_kg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "weight_lbs",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "year_built",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "ShipLocation",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "latitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "ShipMission",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "flight",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "ShipsFind",
+      "kind": "INPUT_OBJECT",
+      "description": null,
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "ID",
+          "typeDisplay": "ID",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "model",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "type",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "role",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "active",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "imo",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mmsi",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "abs",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "class",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "weight_lbs",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "weight_kg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "year_built",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "home_port",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "status",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "speed_kn",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "course_deg",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "latitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "longitude",
+          "description": null,
+          "type": "Float",
+          "typeDisplay": "Float",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "successful_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "attempted_landings",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "mission",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "ShipsResult",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "Ship",
+          "typeDisplay": "[Ship]",
+          "nullable": true
+        },
+        {
+          "name": "result",
+          "description": null,
+          "type": "Result",
+          "typeDisplay": "Result",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "String_comparison_exp",
+      "kind": "INPUT_OBJECT",
+      "description": "expression to compare columns of type String. All fields are combined with logical 'AND'.",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "_eq",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_gt",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_gte",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_ilike",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_in",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String!]",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_is_null",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_like",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_lt",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_lte",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_neq",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_nilike",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_nin",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "[String!]",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_nlike",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_nsimilar",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_similar",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "Subscription",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "users",
+          "description": "fetch data from the table: \"users\"",
+          "type": "users",
+          "typeDisplay": "[users!]!",
+          "nullable": false
+        },
+        {
+          "name": "users_aggregate",
+          "description": "fetch aggregated fields from the table: \"users\"",
+          "type": "users_aggregate",
+          "typeDisplay": "users_aggregate!",
+          "nullable": false
+        },
+        {
+          "name": "users_by_pk",
+          "description": "fetch data from the table: \"users\" using primary key columns",
+          "type": "users",
+          "typeDisplay": "users",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "Volume",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "cubic_feet",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "cubic_meters",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "conflict_action",
+      "kind": "ENUM",
+      "description": "conflict action",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": [
+        {
+          "name": "ignore",
+          "description": "ignore the insert on this row"
+        },
+        {
+          "name": "update",
+          "description": "update the row with the given values"
+        }
+      ]
+    },
+    {
+      "name": "order_by",
+      "kind": "ENUM",
+      "description": "column ordering options",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": [
+        {
+          "name": "asc",
+          "description": "in the ascending order, nulls last"
+        },
+        {
+          "name": "asc_nulls_first",
+          "description": "in the ascending order, nulls first"
+        },
+        {
+          "name": "asc_nulls_last",
+          "description": "in the ascending order, nulls last"
+        },
+        {
+          "name": "desc",
+          "description": "in the descending order, nulls first"
+        },
+        {
+          "name": "desc_nulls_first",
+          "description": "in the descending order, nulls first"
+        },
+        {
+          "name": "desc_nulls_last",
+          "description": "in the descending order, nulls last"
+        }
+      ]
+    },
+    {
+      "name": "timestamptz",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "timestamptz_comparison_exp",
+      "kind": "INPUT_OBJECT",
+      "description": "expression to compare columns of type timestamptz. All fields are combined with logical 'AND'.",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "_eq",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_gt",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_gte",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_in",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "[timestamptz!]",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_is_null",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_lt",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_lte",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_neq",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_nin",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "[timestamptz!]",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users",
+      "kind": "OBJECT",
+      "description": "columns and relationships of \"users\"",
+      "fields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid!",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz!",
+          "nullable": false
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "users_aggregate",
+      "kind": "OBJECT",
+      "description": "aggregated selection of \"users\"",
+      "fields": [
+        {
+          "name": "aggregate",
+          "description": null,
+          "type": "users_aggregate_fields",
+          "typeDisplay": "users_aggregate_fields",
+          "nullable": true
+        },
+        {
+          "name": "nodes",
+          "description": null,
+          "type": "users",
+          "typeDisplay": "[users!]!",
+          "nullable": false
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "users_aggregate_fields",
+      "kind": "OBJECT",
+      "description": "aggregate fields of \"users\"",
+      "fields": [
+        {
+          "name": "count",
+          "description": null,
+          "type": "Int",
+          "typeDisplay": "Int",
+          "nullable": true
+        },
+        {
+          "name": "max",
+          "description": null,
+          "type": "users_max_fields",
+          "typeDisplay": "users_max_fields",
+          "nullable": true
+        },
+        {
+          "name": "min",
+          "description": null,
+          "type": "users_min_fields",
+          "typeDisplay": "users_min_fields",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "users_aggregate_order_by",
+      "kind": "INPUT_OBJECT",
+      "description": "order by aggregate values of table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "count",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "max",
+          "description": null,
+          "type": "users_max_order_by",
+          "typeDisplay": "users_max_order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "min",
+          "description": null,
+          "type": "users_min_order_by",
+          "typeDisplay": "users_min_order_by",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_arr_rel_insert_input",
+      "kind": "INPUT_OBJECT",
+      "description": "input type for inserting array relation for remote table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "Unknown",
+          "typeDisplay": "[Unknown!]!",
+          "nullable": false,
+          "inputField": true
+        },
+        {
+          "name": "on_conflict",
+          "description": null,
+          "type": "users_on_conflict",
+          "typeDisplay": "users_on_conflict",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_bool_exp",
+      "kind": "INPUT_OBJECT",
+      "description": "Boolean expression to filter rows from the table \"users\". All fields are combined with a logical 'AND'.",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "_and",
+          "description": null,
+          "type": "users_bool_exp",
+          "typeDisplay": "[users_bool_exp]",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_not",
+          "description": null,
+          "type": "users_bool_exp",
+          "typeDisplay": "users_bool_exp",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_or",
+          "description": null,
+          "type": "users_bool_exp",
+          "typeDisplay": "[users_bool_exp]",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "id",
+          "description": null,
+          "type": "uuid_comparison_exp",
+          "typeDisplay": "uuid_comparison_exp",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String_comparison_exp",
+          "typeDisplay": "String_comparison_exp",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "String_comparison_exp",
+          "typeDisplay": "String_comparison_exp",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "timestamptz_comparison_exp",
+          "typeDisplay": "timestamptz_comparison_exp",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String_comparison_exp",
+          "typeDisplay": "String_comparison_exp",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_constraint",
+      "kind": "ENUM",
+      "description": "unique or primary key constraints on table \"users\"",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": [
+        {
+          "name": "unique",
+          "description": null
+        },
+        {
+          "name": "or",
+          "description": null
+        },
+        {
+          "name": "primary",
+          "description": null
+        },
+        {
+          "name": "key",
+          "description": null
+        },
+        {
+          "name": "constraint",
+          "description": null
+        },
+        {
+          "name": "users_pkey",
+          "description": null
+        }
+      ]
+    },
+    {
+      "name": "users_insert_input",
+      "kind": "INPUT_OBJECT",
+      "description": "input type for inserting data into table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_max_fields",
+      "kind": "OBJECT",
+      "description": "aggregate max on columns",
+      "fields": [
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "users_max_order_by",
+      "kind": "INPUT_OBJECT",
+      "description": "order by max() on columns of table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "name",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_min_fields",
+      "kind": "OBJECT",
+      "description": "aggregate min on columns",
+      "fields": [
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "users_min_order_by",
+      "kind": "INPUT_OBJECT",
+      "description": "order by min() on columns of table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "name",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_mutation_response",
+      "kind": "OBJECT",
+      "description": "response of any mutation on the table \"users\"",
+      "fields": [
+        {
+          "name": "affected_rows",
+          "description": "number of affected rows by the mutation",
+          "type": "Int",
+          "typeDisplay": "Int!",
+          "nullable": false
+        },
+        {
+          "name": "returning",
+          "description": "data of the affected rows by the mutation",
+          "type": "users",
+          "typeDisplay": "[users!]!",
+          "nullable": false
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "users_obj_rel_insert_input",
+      "kind": "INPUT_OBJECT",
+      "description": "input type for inserting object relation for remote table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "data",
+          "description": null,
+          "type": "users_insert_input",
+          "typeDisplay": "users_insert_input!",
+          "nullable": false,
+          "inputField": true
+        },
+        {
+          "name": "on_conflict",
+          "description": null,
+          "type": "users_on_conflict",
+          "typeDisplay": "users_on_conflict",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_on_conflict",
+      "kind": "INPUT_OBJECT",
+      "description": "on conflict condition type for table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "constraint",
+          "description": null,
+          "type": "users_constraint",
+          "typeDisplay": "users_constraint!",
+          "nullable": false,
+          "inputField": true
+        },
+        {
+          "name": "update_columns",
+          "description": null,
+          "type": "Unknown",
+          "typeDisplay": "[Unknown!]!",
+          "nullable": false,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_order_by",
+      "kind": "INPUT_OBJECT",
+      "description": "ordering options when selecting data from \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "order_by",
+          "typeDisplay": "order_by",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_select_column",
+      "kind": "ENUM",
+      "description": "select columns of table \"users\"",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": [
+        {
+          "name": "column",
+          "description": null
+        },
+        {
+          "name": "name",
+          "description": null
+        },
+        {
+          "name": "id",
+          "description": null
+        },
+        {
+          "name": "rocket",
+          "description": null
+        },
+        {
+          "name": "timestamp",
+          "description": null
+        },
+        {
+          "name": "twitter",
+          "description": null
+        }
+      ]
+    },
+    {
+      "name": "users_set_input",
+      "kind": "INPUT_OBJECT",
+      "description": "input type for updating data in table \"users\"",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "id",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "name",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "rocket",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "timestamp",
+          "description": null,
+          "type": "timestamptz",
+          "typeDisplay": "timestamptz",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "twitter",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "users_update_column",
+      "kind": "ENUM",
+      "description": "update columns of table \"users\"",
+      "fields": [],
+      "inputFields": [],
+      "enumValues": [
+        {
+          "name": "column",
+          "description": null
+        },
+        {
+          "name": "name",
+          "description": null
+        },
+        {
+          "name": "id",
+          "description": null
+        },
+        {
+          "name": "rocket",
+          "description": null
+        },
+        {
+          "name": "timestamp",
+          "description": null
+        },
+        {
+          "name": "twitter",
+          "description": null
+        }
+      ]
+    },
+    {
+      "name": "uuid",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "uuid_comparison_exp",
+      "kind": "INPUT_OBJECT",
+      "description": "expression to compare columns of type uuid. All fields are combined with logical 'AND'.",
+      "fields": [],
+      "inputFields": [
+        {
+          "name": "_eq",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_gt",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_gte",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_in",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "[uuid!]",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_is_null",
+          "description": null,
+          "type": "Boolean",
+          "typeDisplay": "Boolean",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_lt",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_lte",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_neq",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "uuid",
+          "nullable": true,
+          "inputField": true
+        },
+        {
+          "name": "_nin",
+          "description": null,
+          "type": "uuid",
+          "typeDisplay": "[uuid!]",
+          "nullable": true,
+          "inputField": true
+        }
+      ],
+      "enumValues": []
+    },
+    {
+      "name": "link__Purpose",
+      "kind": "ENUM",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": [
+        {
+          "name": "SECURITY",
+          "description": "`SECURITY` features provide metadata necessary to securely resolve fields."
+        },
+        {
+          "name": "EXECUTION",
+          "description": "`EXECUTION` features provide metadata necessary for operation execution."
+        }
+      ]
+    },
+    {
+      "name": "link__Import",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "federation__FieldSet",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "_Any",
+      "kind": "SCALAR",
+      "description": null,
+      "fields": [],
+      "inputFields": [],
+      "enumValues": []
+    },
+    {
+      "name": "_Service",
+      "kind": "OBJECT",
+      "description": null,
+      "fields": [
+        {
+          "name": "sdl",
+          "description": null,
+          "type": "String",
+          "typeDisplay": "String",
+          "nullable": true
+        }
+      ],
+      "inputFields": [],
+      "enumValues": []
+    }
+  ],
+  "stats": {
+    "objectTypes": 62,
+    "inputTypes": 20,
+    "enums": 6,
+    "scalars": 12
+  }
+}
